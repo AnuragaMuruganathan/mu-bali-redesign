@@ -1,0 +1,57 @@
+{
+  "site": "mu-bali",
+  "originalUrl": "https://mu-bali.com/",
+  "originalDomain": "mu-bali.com",
+  "siteType": "single-page",
+  "industry": "boutique-resort-spa",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Reem Kufi",
+    "allowed": ["Reem Kufi"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#2992D7", "#175D75"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": ["#stay", "#gallery", "#faq"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#100 Coastal Minimalism"],
+    "layout": ["#62 Asymmetric Grid", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Original brand accent is #2992D7 from the vector logo; deep sea #175D75 comes from the original global theme.",
+    "The original Reem Kufi font file and vector logo are self-hosted.",
+    "All photography is original MU media, downloaded once and resized locally.",
+    "No section gaps, numbering, playback controls, cursor effects, or pinned motion.",
+    "Direction: The place carries it. The cliff-edge horizon becomes a recurring full-width editorial frame; accommodation switching is the live interaction."
+  ]
+}

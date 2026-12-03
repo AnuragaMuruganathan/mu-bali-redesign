@@ -1,0 +1,18 @@
+{
+  "site": "mu-bali",
+  "industry": "boutique-resort-spa",
+  "style": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#100 Coastal Minimalism"],
+    "layout": ["#62 Asymmetric Grid", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Reem Kufi"],
+  "palette": ["#2992D7", "#175D75", "#F2F8FC"],
+  "hero": "full-bleed slow-crossfading cliff and ocean photography beneath a separate sticky header; oversized two-line sanctuary statement and one booking action",
+  "sections": ["cinematic ocean hero", "four-frame asymmetric resort introduction", "interactive accommodation editorial with room details", "split cliffside restaurant story", "three-panel spa and yoga composition", "mixed-ratio draggable coastal gallery", "compact FAQ and practical information", "contact plus short footer"],
+  "motifs": ["the horizon and wave rhythm from the MU logo translated into wide image divisions"],
+  "components": ["HeroCrossfade", "StayExplorer", "GalleryRail", "FaqList", "CompactFooter"],
+  "header": "sticky, original vector logo left, five sentence-case links and booking right",
+  "footer": "compact deep-sea field with contact and inline navigation"
+}

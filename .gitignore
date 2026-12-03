@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+qa*/
+audit/
+.taste-skill/
+.cache/
+assets-original/
+original-*
+.env*
+*.log
+.DS_Store
+.vercel/
